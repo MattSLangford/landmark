@@ -1,8 +1,12 @@
 # Redirects from what the browser requests to what we serve
-/hello                /tap.html
-/hello.html			  /tap.html
-/hi                   /tap.html
-/hi.html              /tap.html
+/hello                https://landmarkchurch.churchcenter.com/welcome
+/hello.html			  https://landmarkchurch.churchcenter.com/welcome
+/hi                   https://landmarkchurch.churchcenter.com/welcome
+/hi.html              https://landmarkchurch.churchcenter.com/welcome
+/tap				  https://landmarkchurch.churchcenter.com/welcome
+/tap.html			  https://landmarkchurch.churchcenter.com/welcome
+/welcome			  https://landmarkchurch.churchcenter.com/welcome
+/welcome.html		  https://landmarkchurch.churchcenter.com/welcome
 /give				  /giving
 /donate				  /giving
 /donation			  /giving
