@@ -50,10 +50,15 @@
     ]
   }
   </script>
-<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16514772817"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW-16514772817'); </script>
-<script>
-  gtag('event', 'conversion', {'send_to': 'AW-16514772817/MQMmCP2OkaIZENHe7cI9'});
-</script>
+  <!-- Google tag (gtag.js), conversion measurement only; no ad personalization. -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16514772817"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('set', 'allow_ad_personalization_signals', false);
+    gtag('js', new Date());
+    gtag('config', 'AW-16514772817');
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -240,6 +245,13 @@
   </footer>
   <script src="https://js.churchcenter.com/modal/v1"></script>
   <script>
+    // Measure visit intent only when a visitor selects an existing map link.
+    document.querySelectorAll('.map-links a').forEach((link) => {
+      link.addEventListener('click', () => {
+        gtag('event', 'conversion', {'send_to': 'AW-16514772817/D1AvCIeI8dcdENHe7cI9'});
+      });
+    });
+
     const menuToggle = document.querySelector('.menu-toggle');
     const siteNav = document.getElementById('primary-menu');
     const closeBtn = document.querySelector('.menu-close');
